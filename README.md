@@ -117,7 +117,8 @@ setups. The first device build ran Facebook Research's
 time on Raspberry Pi 5 units in two helmet prototypes, with full-duplex voice over
 Wi-Fi. I retrained that denoiser on mixtures of public speech recordings and
 gunshot sounds, so it would hold up under impulsive noise. This build received a
-commendation from the director of the Army Future Innovation Research Center.
+commendation from the director of the Army Future Innovation Research Center
+and was recognized as an employee invention by the Army.
 
 This public version (September 2026) was rebuilt with a narrower scope around GTCRN:
 single-microphone headset communication between two peers and its software
