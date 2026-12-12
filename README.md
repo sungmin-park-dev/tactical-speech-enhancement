@@ -115,8 +115,12 @@ Work began in July 2025 with a review of real-time voice communication
 setups. The first device build ran Facebook Research's
 [denoiser](https://github.com/facebookresearch/denoiser) (Demucs-based) in real
 time on Raspberry Pi 5 units in two helmet prototypes, with full-duplex voice over
-Wi-Fi, and the model was then retrained starting from that denoiser. This
-public version (September 2026) was rebuilt with a narrower scope around GTCRN:
+Wi-Fi. I retrained that denoiser on mixtures of public speech recordings and
+gunshot sounds, so it would hold up under impulsive noise. This build received a
+commendation from the director of the Army Future Innovation Research Center
+and was recognized as an employee invention by the Army.
+
+This public version (September 2026) was rebuilt with a narrower scope around GTCRN:
 single-microphone headset communication between two peers and its software
 validation. Code and records from the earlier build are not included here.
 
@@ -127,7 +131,7 @@ validation. Code and records from the earlier build are not included here.
 | Earlier device build (owner-reported) | Model inference on two Raspberry Pi 5 units and Wi-Fi/hotspot voice communication were achieved in the earlier implementation. Its code is not in this repository. |
 | This public version | Processing and networking rebuilt and checked with fixed test inputs and automated tests: 187 tests pass with 0 skipped, locally and on GitHub Actions (Linux, Python 3.11 and 3.13). |
 | Local latency (macOS arm64) | Mean 0.72 ms per 16 ms frame over 10,000 frames, max 2.94 ms, 0 frames over 16 ms. |
-| Raspberry Pi measurements of this version | Not yet done. Speech quality, end-to-end latency and false-mute rate are unmeasured. |
+| Raspberry Pi measurements of this version | Not measured for this version; speech quality, end-to-end latency and false-mute rate on the Pi are open. The earlier device build ran on two Pi 5 units (see History). |
 
 The default thresholds and recovery times are initial values for software
 testing. The next step is tuning input gain and timing on real devices and
